@@ -1,11 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-"""2 Free Hollywood-Grade Real-Time Cinema Film Looks for CineLook 5 Lite."""
+"""3 free calibrated cinema film looks for CineLook 5 Lite v2.0."""
 
 PRESETS = {
     "KODAK_2383": {
         "label": "Kodak 2383 Cinema",
-        "description": "Classic Hollywood teal-and-orange print film curve, warm bloom, velvety shadows & fine 35mm grain",
+        "short": "Kodak 2383",
+        "description": "Classic Hollywood teal-and-orange print film curve, warm bloom, velvety shadows and fine 35mm grain",
         "lift": (0.96, 1.00, 1.04, 1.0),
         "gamma": (1.03, 1.00, 0.96, 1.0),
         "gain": (1.12, 1.03, 0.90, 1.0),
@@ -26,7 +27,8 @@ PRESETS = {
     },
     "ANAMORPHIC_SCIFI": {
         "label": "Anamorphic Sci-Fi",
-        "description": "Iconic horizontal cinema-blue anamorphic lens streaks, deep teal shadows & chromatic dispersion",
+        "short": "Anamorphic",
+        "description": "Horizontal cinema-blue anamorphic lens streaks, deep teal shadows and chromatic dispersion",
         "lift": (0.94, 1.00, 1.08, 1.0),
         "gamma": (0.96, 1.01, 1.06, 1.0),
         "gain": (1.06, 1.06, 1.10, 1.0),
@@ -44,6 +46,28 @@ PRESETS = {
         "vignette": 0.38,
         "grain": 0.10,
         "sharpen": 0.16,
+    },
+    "NOIR_35MM": {
+        "label": "35mm Silver Noir",
+        "short": "Silver Noir",
+        "description": "High-contrast silver-gelatin monochrome cinema, luminous highlight glow and 35mm grain",
+        "lift": (0.96, 0.96, 0.97, 1.0),
+        "gamma": (1.02, 1.02, 1.02, 1.0),
+        "gain": (1.18, 1.18, 1.16, 1.0),
+        "saturation": 0.0,
+        "contrast": 0.22,
+        "brightness": 0.03,
+        "bloom_strength": 0.58,
+        "bloom_threshold": 0.70,
+        "bloom_size": 0.70,
+        "bloom_tint": (1.0, 1.0, 1.0, 1.0),
+        "flare_strength": 0.12,
+        "flare_threshold": 1.1,
+        "flare_tint": (1.0, 1.0, 1.0, 1.0),
+        "dispersion": 0.0,
+        "vignette": 0.48,
+        "grain": 0.28,
+        "sharpen": 0.18,
     },
 }
 
