@@ -1,15 +1,15 @@
 schema_version = "1.0.0"
 
-id = "polyforge_cinelook_lite"
-version = "1.0.0"
-name = "PolyForge CineLook 5 Lite"
-tagline = "Free 1-Click Real-Time Cinema Film Grading & Anamorphic Flare for Blender 5.3+"
+id = "cinelook_5_lite"
+version = "2.0.0"
+name = "CineLook 5 Lite"
+tagline = "Free viewport film grading, AgX False Color and split wipe"
 maintainer = "PolyForgeWorks <codesummer369@gmail.com>"
 type = "add-on"
 
-website = "https://polyforgeworks.gumroad.com/l/cinelook-lite"
+website = "https://polyforgeworks.gumroad.com/l/cinelook-5-lite"
 
-tags = ["Compositing", "Render"]
+tags = ["Compositing", "Render", "Lighting"]
 
 blender_version_min = "4.2.0"
 
