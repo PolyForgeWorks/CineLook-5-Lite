@@ -1,5 +1,7 @@
 # CineLook 5 Lite v2.0 (Free Blender 4.2 – 5.3+ Extension)
 
+![CineLook-5-Lite 2027 Showcase](images/cinelook_2027_hero.jpg)
+
 Real-time GPU Viewport Compositor film grading, calibrated **AgX False Color Exposure Meter**, and **Interactive Split-Screen Wipe** for Blender 4.2 – 5.3+ (EEVEE Next & Cycles).
 
 ![CineLook 5 v2.0 Real-Time Viewport Modes](images/cinelook_v2_qa_grid.png)
